@@ -13,7 +13,7 @@
     "@stripe/stripe-js": "^8.6.1",
     "@types/katex": "^0.16.7",
     "@vercel/node": "^5.5.16",
-    "firebase": "^10.8.0",
+    "firebase": "^13.5.1",
     "firebase-admin": "^13.6.0",
     "idb-keyval": "^6.2.1",
     "katex": "^0.16.27",
